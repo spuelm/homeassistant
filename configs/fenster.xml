@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rollos> 
+    <!-- rolloname: WKN(0), SCH(1), LFT(2), auf(3), zu(4) -->
+    <rollo name="OGSTE_RS_MG"   wkn="-1" sch="75" lft="75" auf="0" zu="100" startazimut="0"   endazimut="110" startelev="0"  endelev=" 90" onlyazimut="1"/>
+    <rollo name="EGWOZ_RS_VM_R" wkn="0"  sch="85" lft="85" auf="0" zu="100" startazimut="0"   endazimut="200" startelev="0"  endelev="-90" onlyazimut="1"/>
+    <rollo name="EGWOZ_RS_VM_L" wkn="0"  sch="85" lft="85" auf="0" zu="100" startazimut="0"   endazimut="200" startelev="0"  endelev="-90" onlyazimut="1"/>
+    <rollo name="OGSIL_RS_VM"   wkn="0"  sch="80" lft="50" auf="0" zu="100" startazimut="0"   endazimut="200" startelev="0"  endelev="-90" onlyazimut="1"/> 
+    <rollo name="EGWOZ_RS_NM"   wkn="0"  sch="79" lft="79" auf="0" zu="100" startazimut="149" endazimut="295" startelev="37" endelev="-90" onlyazimut="0"/>  
+    <rollo name="EGKUE_RS_NM"   wkn="0"  sch="80" lft="80" auf="0" zu="100" startazimut="149" endazimut="235" startelev="37" endelev="-90" onlyazimut="0"/> 
+    <rollo name="OGBAD_RS_NM"   wkn="-1" sch="73" lft="66" auf="0" zu="100" startazimut="145" endazimut="295" startelev="37" endelev="-90" onlyazimut="0"/>
+    <rollo name="OGSIL_RS_NM"   wkn="0"  sch="73" lft="56" auf="0" zu="100" startazimut="145" endazimut="295" startelev="37" endelev="-90" onlyazimut="0"/>
+    <rollo name="FLURE_RS_EG"   wkn="63" sch="68" lft="63" auf="0" zu="0"   startazimut="227" endazimut="304" startelev="90" endelev="-90" onlyazimut="1"/>
+    <rollo name="EGGWC_RS_AB"   wkn="77" sch="77" lft="77" auf="0" zu="100" startazimut="227" endazimut="304" startelev="90" endelev="-90" onlyazimut="1" note="Winter"/>
+    <rollo name="EGKUE_RS_AB"   wkn="59" sch="80" lft="80" auf="0" zu="100" startazimut="227" endazimut="304" startelev="90" endelev="-90" onlyazimut="1" disabled="yes"/>
+    <rollo name="OGSTE_RS_AB"   wkn="63" sch="80" lft="63" auf="0" zu="100" startazimut="227" endazimut="350" startelev="48" endelev="-90" onlyazimut="0"/> 
+    <rollo name="OGBAD_RS_AB"   wkn="-1" sch="73" lft="66" auf="0" zu="100" startazimut="227" endazimut="350" startelev="48" endelev="-90" onlyazimut="0" note="Winter"/>
+    <rollo name="FLURE_RS_OG"   wkn="39" sch="80" lft="39" auf="0" zu="39"  startazimut="227" endazimut="350" startelev="48" endelev="-90" onlyazimut="0"/>
+</rollos>    

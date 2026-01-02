@@ -1,0 +1,38 @@
+- id: '1766558469292'
+  alias: Neue Automation
+  description: ''
+  triggers:
+  - trigger: time_pattern
+    id: zeit_trigger
+    seconds: /10
+    hours: '*'
+    minutes: '*'
+    enabled: true
+  - trigger: state
+    entity_id:
+    - sensor.khz_sw_zirk_temperatur
+    id: zirk_temp
+    enabled: false
+  actions:
+  - action: python_script.exec
+    metadata: {}
+    data:
+      file: python_scripts/hello_world.py
+      triggersource: temperatur
+      trigger_id: '{{ trigger.id }}'
+  mode: single
+- id: '1766996105984'
+  alias: Fensterconfig geaendert
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id:
+    - event.folder_watcher_config_configs
+  - trigger: homeassistant
+    event: start
+  conditions: []
+  actions:
+  - action: python_script.exec
+    data:
+      file: python_scripts/readfensterconfig.py
+  mode: single
