@@ -3,8 +3,10 @@ custom_components
 deps\
 pyscript
 .storage
+.cloud
 .ha_run.lock
 .HA_VERSION
 home-assistant_v2.db*
 home-assistant.log.fault
 tts
+*.yaml
